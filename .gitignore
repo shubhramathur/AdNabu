@@ -1,0 +1,20 @@
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Pytest / reports
+.pytest_cache/
+reports/
+
+# Local editor / OS files
+.DS_Store
+.idea/
+.vscode/
